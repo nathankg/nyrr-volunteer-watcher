@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-04T14:49:17+00:00",
- "discovery_failures": 6019,
+ "checked_at": "2026-12-04T15:10:08+00:00",
+ "discovery_failures": 6020,
  "events": {
   "https://events.nyrr.org/435525f3d6d28f467f7e": {
    "name": "Unknown event",
